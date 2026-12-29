@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Joyal 👋
 
-<!--
-**joyal0711/joyal0711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ECE student working towards a career in embedded software and firmware.
 
-Here are some ideas to get you started:
+## 🔭 Now
+- Building a Smart Portable Mini Oscilloscope (STM32F407)
+- Improving my Embedded C and digital electronics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+C, Embedded C, Arduino, ESP32, STM32, KiCad, Multisim
+
+## 📂 Projects
+- Water turbidity monitor: ESP32, sensor, LCD and Telegram alerts
+- [Microcontroller projects](https://github.com/joyal0711/microcontroller-projects) (uploading one by one)
+
+## 📫 Contact
+- [LinkedIn](https://www.linkedin.com/in/joyal-j-81a6a42a4)
+- joyal7102005@gmail.com
